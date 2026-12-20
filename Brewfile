@@ -22,6 +22,7 @@ brew 'mas'
 brew 'php'
 brew 'pkg-config'
 brew 'ruby'
+brew 'svn'
 brew 'telnet'
 brew 'terraform'
 brew 'terraform-inventory'
@@ -37,7 +38,6 @@ cask 'authy'
 cask 'bettertouchtool'
 cask 'caffeine'
 cask 'dropbox'
-cask 'google-chrome'
 cask 'iterm2'
 cask 'keybase'
 cask 'phpstorm'
@@ -57,3 +57,5 @@ cask 'querious'
 
 mas 'Moom', id: 419330170
 mas 'Spark', id: 1176895641
+mas 'Canary Mail', id: 1236045954
+mas 'Todoist', id: 585829637
