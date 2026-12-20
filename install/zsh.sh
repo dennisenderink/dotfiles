@@ -1,3 +1,3 @@
 #!/usr/bin/env bash
 
-sudo dscl . -create /Users/$USER UserShell /usr/local/bin/zsh
+sudo dscl . -create /Users/$USER UserShell /opt/homebrew/bin/zsh
