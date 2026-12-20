@@ -1,9 +1,11 @@
 antigen use oh-my-zsh
 
 antigen bundles <<EOBUNDLES
+  alias-finder
 	git
 	git-extras
 	git-flow
+  git-prompt
 	symfony2
 	vagrant
 	yarn
@@ -13,5 +15,7 @@ antigen bundles <<EOBUNDLES
 EOBUNDLES
 
 antigen theme pygmalion
+
+#antigen theme candy
 
 antigen apply

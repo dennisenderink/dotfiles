@@ -3,6 +3,7 @@
 # PHP extensions
 pecl install memcached
 pecl install imagick
+pecl install xdebug
 
 # Composer
 curl -sS https://getcomposer.org/installer | php
