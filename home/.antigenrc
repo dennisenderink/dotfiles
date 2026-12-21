@@ -6,7 +6,7 @@ antigen bundles <<EOBUNDLES
 	git-extras
 	git-flow
   git-prompt
-	symfony2
+	symfony
 	vagrant
 	yarn
 	z
